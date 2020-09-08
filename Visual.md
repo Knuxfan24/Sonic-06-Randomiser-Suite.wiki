@@ -22,4 +22,4 @@ This tab controls the various elements of texture randomisation.
 
 This tab also adds a grey Forbidden Textures button at the bottom of the window. This option will allow textures to be marked as forbidden, preventing them from being edited or included in the Randomisation Process.
 
-[[images/forbidden.png]]
+[[images/forbidden_visual.png]]
