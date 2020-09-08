@@ -1,6 +1,6 @@
 [[images/scene.png]]
 
-This tab controls the various elements of Scena Lua Randomisation (usually relating to lighting values).
+This tab controls the various elements of Scene Lua Randomisation (usually relating to lighting values).
 
 * Randomise Ambient Light - This option will change the colour and intensity of the ambient light in stages. This usually affects the colours of a stage's shadows.
 
