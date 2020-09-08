@@ -1,4 +1,4 @@
-[[images/placement_general.png]]
+[[images/placement.png]]
 
 ### Mods Directory and Game Executable
 
