@@ -7,3 +7,9 @@ At the top of the Randomiser Suite, there will be two empty boxes, labeled as `M
 ### Randomisation Seed
 
 Beneath the `Game Executable` box is a box for a Randomisation Seed. This will contain a random number that the Randomiser will use to determine its choices, this number can be changed to anything (even a string of letters or words). The button on the right of this box will generate a new random number. This number will also determine what the resulting mod's name will be in your mods directory, making it easy to find specific ones.
+
+***
+
+Once you have selected all your options (refer to the other pages on this Wiki for information on the various Randomiser options) click the green Randomise button and wait as your randomised mod is generated.
+
+The button on the bottom right of the application window will show the About dialog, showing the credits of people who had a hand in the Randomiser Suite's development in some way.
