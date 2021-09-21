@@ -62,7 +62,7 @@ Changes elements of various details in stages that do not impact playability of 
 
 * Changing the colour of the Aquatic Base glass shutters between the standard blue and the unused red.
 
-* Changing the colour of the Chaos Emeralds in End of the World.
+* Changing the colour of the Chaos Emeralds in End of the World and Tag Mode.
 
 * Changing the character spawned by the underused `player_npc` object.
 
