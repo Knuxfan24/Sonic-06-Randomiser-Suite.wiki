@@ -28,7 +28,7 @@ These two buttons do exactly what they say on the tin. Allowing the user to save
 
 ***
 
-The following buttons are present no matter which tab is selected.
+The following buttons are present no matter which tab is selected, but are documented here due to their more generic nature.
 
 ### Documentation
 
