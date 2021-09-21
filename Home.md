@@ -1,3 +1,7 @@
-Welcome to the Sonic '06 Randomiser Suite wiki!
+<h1 align="center">Welcome to the Sonic '06 Randomiser Suite wiki!</h1>
+<p align="center">
+    <img src="https://github.com/Knuxfan24/Sonic-06-Randomiser-Suite/wiki/images/header_logo.png"
+         width="512"/>
+</p>
 
-This is currently based on the version of the Randomiser that was last committed to in September 2020 and is going to be rewritten to reflect the new 2021 revision soon(tm).
+TODO: Actually fill this out.
