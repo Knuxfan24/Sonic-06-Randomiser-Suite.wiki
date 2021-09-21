@@ -1,6 +1,6 @@
 [[images/tab_object_placement.png]]
 
-This tab controls elements of the Randomisation process that affect the Object Placement within stages, controlled by the game's .set files.
+This tab controls elements of the Randomisation process that affect the Object Placement within stages, controlled by the game's `.set` files.
 
 ***
 
