@@ -4,4 +4,4 @@
          width="512"/>
 </p>
 
-TODO: Actually fill this out.
+This set of pages contains information and overviews on the various randomisers present in the Randomiser Suite, as well as general information on usage.
