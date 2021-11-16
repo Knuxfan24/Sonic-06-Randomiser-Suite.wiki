@@ -10,8 +10,6 @@ Changes what scene lua binary (`.lub` file) each event should use to determine t
 
 ### Randomise Event X Rotation
 
-**This option is not recommended to be enabled due to it being kinda funky to look at**
-
 Randomly rotates every in-engine cutscene on the X axis (pitch), this option tends to look very weird, often resulting in the environment around characters and objects being completely upside down.
 
 ### Randomise Event Y Rotation
@@ -20,25 +18,17 @@ Randomly rotates every in-engine cutscene on the Y axis (yaw), unlike the X and 
 
 ### Randomise Event Z Rotation
 
-**This option is not recommended to be enabled due to it being kinda funky to look at**
-
 Randomly rotates every in-engine cutscene on the Z axis (roll), this option tends to look very weird, often resulting in the environment around characters and objects being completely upside down.
 
 ### Randomise Event X Position
-
-**This option is not recommended to be enabled due to it often placing scenes far out of bounds**
 
 Randomises the origin point to base each in-engine cutscene off on the X axis.
 
 ### Randomise Event Y Position
 
-**This option is not recommended to be enabled due to it often placing scenes far out of bounds**
-
 Randomises the origin point to base each in-engine cutscene off on the Y axis.
 
 ### Randomise Event Z Position
-
-**This option is not recommended to be enabled due to it often placing scenes far out of bounds**
 
 Randomises the origin point to base each in-engine cutscene off on the Z axis.
 

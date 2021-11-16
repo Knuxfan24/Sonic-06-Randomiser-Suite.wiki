@@ -22,10 +22,6 @@ The Randomisation Seed is also used to identify the created mod file for the Mod
 
 An option that, if enabled, will have the Randomiser choose the various randomisation options itself (except for some that are likely to frequently crash the game or cause massive performance hitches). The `Weight` value below this checkbox controls how likely the Wildcard is to enable an option.
 
-### Save and Load Config
-
-These two buttons do exactly what they say on the tin. Allowing the user to save or load a Configuration File to reuse previous settings. The load option can also load the Wildcard's log files, in case the user wishes to see what options it ended up enabling.
-
 ***
 
 The following buttons are present no matter which tab is selected, but are documented here due to their more generic nature.
@@ -38,6 +34,10 @@ Simply opens the home page of this Wiki.
 
 Displays a box showing the credits to the Randomiser.
 
+### Save and Load Config
+
+These two buttons do exactly what they say on the tin. Allowing the user to save or load a Configuration File to reuse previous settings. The load option can also load the Wildcard's log files, in case the user wishes to see what options it ended up enabling.
+
 ### Randomise
 
-Begins the randomisation process. Progress is logged and presented to the user via a seperate command line window which is created upon this button being clicked.
+Begins the randomisation process. Progress is logged and presented to the user within the main window, disabling all other window interaction besides the `Documentation`, `About` and `Save Config` buttons.

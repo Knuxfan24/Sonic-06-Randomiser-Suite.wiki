@@ -12,4 +12,6 @@ Caching the XMAs increases the space of the Randomiser's folder, but will massiv
 
 ### Voice Packs
 
-Allows the user to add pre-created voice packs to add new sounds to the Object Placement Voice Randomisation (and also affects the Event Voice Line Shuffler if Gameplay Lines are included). My voice packs can be found [here](https://github.com/Knuxfan24/Sonic-06-Randomiser-Suite-Voice-Packs) and can also be used as a reference for creating your own.
+Allows the user to select pre-created voice packs to add new sounds to the Object Placement Voice Randomisation (and also affects the Event Voice Line Shuffler if Gameplay Lines are included). My voice packs can be found [here](https://github.com/Knuxfan24/Sonic-06-Randomiser-Suite-Voice-Packs) and can also be used as a reference for creating your own.
+
+Any voice packs must be placed in the `VoicePacks` folder in the application directory.

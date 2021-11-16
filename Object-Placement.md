@@ -8,6 +8,10 @@ This tab controls elements of the Randomisation process that affect the Object P
 
 Changes what enemy types will appear within the stages. The available types can be configured in the list on the first tab of the sub box to the right.
 
+### Exclude Bosses
+
+Exempts Bosses from being included in the Enemy Randomisation process, keeping them intact. This does NOT prevent the Enemy Randomiser from changing a standard enemy into a boss however.
+
 ### Randomise Enemy Behaviour
 
 Changes how the enemies within the stage will behave. This option is heavily recommended if Enemy Type Randomisation is also enabled, as enemies using the behaviour values of other enemies have a VERY high chance to crash the game.
@@ -54,8 +58,6 @@ Changes what types of doors show up in stages. This is not considered a Cosmetic
 
 Changes how far away an object can be spawned from, higher values (configurable in the Minimum and Maximum Numerical Selectors below) will cause an object to appear from a longer range, but too many objects loaded in will very likely impact performance.
 
-Due to the fact that Draw Distance randomiser is not likely to crash the game, the Wildcard can enable it, but can not select random minimum and maximum values.
-
 ### Randomise Cosmetic Details
 
 Changes elements of various details in stages that do not impact playability of the stages. These are:
@@ -69,3 +71,5 @@ Changes elements of various details in stages that do not impact playability of 
 * Changing the colour of the posts for the Trials of Soleanna.
 
 * Changing the level graphic shown on the Mirror of Soleanna.
+
+* Changing the appearance of the various NPCs in Soleanna (excluding the shop keeper).

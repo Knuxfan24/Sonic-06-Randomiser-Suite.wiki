@@ -10,6 +10,8 @@ Changes what song will play in stages and town missions. The available songs can
 
 ### Randomise Enemy Health
 
+**This option is not recommended due to enemies becoming very tedious to defeat**
+
 Randomises how much health every enemy behaviour has, between the Minimum and Maximum values below.
 
 ### Include Bosses
@@ -34,4 +36,4 @@ Randomises all the text strings and their placeholders in the Message Tables, ch
 
 **This option is not recommended due to potential for patches clashing and due to potentially bizarre gameplay changes**
 
-Fetches the user's [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches) and forces the generated mod to enable ones selected at random.
+Forces the generated mod to enable random [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches), from the user's own list stored at `%localappdata%\Unify\Patches`. Patches can be excluded from the selection chance from the list on the third tab of the sub box to the right.
