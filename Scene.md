@@ -36,4 +36,8 @@ Randomises the density (or thickness) of the scene's fog. Due to how these value
 
 ### Randomise Environment Maps
 
-Randomises the scene's Environment Map (often referred to as a Cubemap), these are simple six sided textures that act as reflections to cast onto shiny surfaces. The available cubemaps can be configured in the list in the sub box to the right.
+Randomises the scene's Environment Map (often referred to as a Cubemap), these are simple six sided textures that act as reflections to cast onto shiny surfaces. The available cubemaps can be configured in the list in the first tab of the sub box to the right.
+
+### Randomise Skyboxes
+
+Randomises the sky that will be drawn in a stage. The available skyboxes can be configured in the list in the second tab of the sub box to the right.
