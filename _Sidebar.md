@@ -7,6 +7,7 @@
 		- [Object Placement](Object-Placement)
 		- [Event](Event)
 		- [Scene](Scene)
+		- [Animations](Animations)
 		- [Miscellaneous](Miscellaneous)
 	
 	- [Custom](Custom)
