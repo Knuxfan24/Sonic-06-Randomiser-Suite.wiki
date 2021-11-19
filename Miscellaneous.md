@@ -36,4 +36,8 @@ Randomises all the text strings and their placeholders in the Message Tables, ch
 
 **This option is not recommended due to potential for patches clashing and due to potentially bizarre gameplay changes**
 
-Forces the generated mod to enable random [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches), from the user's own list stored at `%localappdata%\Unify\Patches`. Patches can be excluded from the selection chance from the list on the third tab of the sub box to the right.
+Forces the generated mod to enable random [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches), from the user's own list stored at `%localappdata%\Unify\Patches`. Patches can be excluded from the selection chance from the list on the third tab of the sub box to the right and the liklihood of a patch being enabled can be controlled by the Weight value below the Checkbox.
+
+### Auto Unlock Episodes
+
+Modifies Sonic's first mission lua to set the global flags to unlock Shadow and Silver's episodes from the start of the game. Useful when playing through from a new file so you don't need to play Sonic's story over and over.
