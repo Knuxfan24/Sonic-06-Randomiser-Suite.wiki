@@ -8,6 +8,7 @@
 		- [Event](Event)
 		- [Scene](Scene)
 		- [Animations](Animations)
+		- [Textures](Textures)
 		- [Miscellaneous](Miscellaneous)
 	
 	- [Custom](Custom)
