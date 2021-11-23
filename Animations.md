@@ -8,6 +8,16 @@ This tab controls elements of the Randomisation process that affect animation el
 
 Takes the various character animations specified in each player's PKG and shuffles them between themselves. Animations can't go to another character due to how Ninja models work.
 
+### Use All Animations
+
+Changes the Gameplay Animation Randomiser's behaviour to search the appropriate player archive for animations and use those, instead of only getting ones defined in the player pkg, this allows unused animations (such as Sonic's leftover TGS animations) to be included in the process.
+
+### Include Event Animations
+
+**This option is not recommended to be enabled due to event animations frequently being placed off screen**
+
+Adds the character's cutscene animations to the Gameplay Animation Randomiser, allowing them to be included in the process.
+
 ### Shuffle Event Animations
 
 Takes the character animation files used in cutscenes and shuffles them. Giving characters animations from their appearances in other cutscenes.

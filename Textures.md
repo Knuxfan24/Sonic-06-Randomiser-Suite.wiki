@@ -13,3 +13,11 @@ Enables Texture Randomisation. By default, the Texture Randomiser will take all 
 ### Randomise Per Archive
 
 Changes how the Texture Randomiser functions so that it will not cross textures between archives. Preventing, for example, Sonic's textures from ending up on a wall in Aquatic Base.
+
+### Allow Duplicates
+
+Removes the check that stops an individual texture from being used more than once.
+
+### Only Use Custom Textures
+
+Ignore all the base game textures when randomising and only select any custom ones. This forces `Allow Duplicates` on to ensure the process doesn't run out of choices.
