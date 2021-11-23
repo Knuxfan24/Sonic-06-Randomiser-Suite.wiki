@@ -14,7 +14,7 @@ Changes the Gameplay Animation Randomiser's behaviour to search the appropriate 
 
 ### Include Event Animations
 
-**This option is not recommended to be enabled due to event animations frequently being placed off screen**
+**This option is not recommended to be enabled due to event animations frequently being long, and certain gameplay animations being forced to play out before restoring control to the player**
 
 Adds the character's cutscene animations to the Gameplay Animation Randomiser, allowing them to be included in the process.
 
