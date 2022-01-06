@@ -2,7 +2,6 @@
 
 - Usage
 	- [General](General)
-
 	- Randomisers
 		- [Object Placement](Object-Placement)
 		- [Event](Event)
@@ -14,7 +13,6 @@
 		- [Miscellaneous](Miscellaneous)
 	
 	- [Custom](Custom)
-	
 	- [Wildcard](Wildcard)
 	
 - [Frequently Asked Questions](FAQ)
