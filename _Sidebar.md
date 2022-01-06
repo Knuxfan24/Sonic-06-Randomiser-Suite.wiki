@@ -9,8 +9,12 @@
 		- [Scene](Scene)
 		- [Animations](Animations)
 		- [Textures](Textures)
+		- [Audio](Audio)
+		- [Text](Text)
 		- [Miscellaneous](Miscellaneous)
 	
 	- [Custom](Custom)
+	
+	- [Wildcard](Wildcard)
 	
 - [Frequently Asked Questions](FAQ)

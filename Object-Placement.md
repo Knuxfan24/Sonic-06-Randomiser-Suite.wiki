@@ -73,3 +73,7 @@ Changes elements of various details in stages that do not impact playability of 
 * Changing the level graphic shown on the Mirror of Soleanna.
 
 * Changing the appearance of the various NPCs in Soleanna (excluding the shop keeper).
+
+### Randomise Particles
+
+Changes what particle systems are called for in stages, these are usually used for things such as flames, snow or other graphical effects. The valid particle banks to select particles from can be configured in the list on the eighth tab of the sub box to the right.

@@ -21,3 +21,9 @@ Removes the check that stops an individual texture from being used more than onc
 ### Only Use Custom Textures
 
 Ignore all the base game textures when randomising and only select any custom ones. This forces `Allow Duplicates` on to ensure the process doesn't run out of choices.
+
+### Delete Stage Textures
+
+**This option is not recommended to be enabled due to it being potentially unstable and causing flashing**
+
+Deletes all the textures in the selected stage archives. When a texture is missing, the game will usually grab whatever texture data is currently in its memory to fill the gap, leading to textures from characters and objects often being pulled and changing on the fly.

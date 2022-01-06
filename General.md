@@ -18,10 +18,6 @@ This is the Seed that the Randomiser functions will use to base their selections
 
 The Randomisation Seed is also used to identify the created mod file for the Mod Manager.
 
-### Wildcard
-
-An option that, if enabled, will have the Randomiser choose the various randomisation options itself (except for some that are likely to frequently crash the game or cause massive performance hitches). The `Weight` value below this checkbox controls how likely the Wildcard is to enable an option.
-
 ***
 
 The following buttons are present no matter which tab is selected, but are documented here due to their more generic nature.

@@ -16,6 +16,8 @@ Randomises the Red, Green and Blue colours of the main lighting, along with it's
 
 Randomises the Red, Green and Blue colours of the main lighting, along with it's power modifier. This lighting value tends to be used for extra lighting details, often to add extra subtle lighting to the bottom of a character.
 
+All three Light Colour Randomisers can be influenced through the Minimum Value Numerical Selector below this option, this controls overall brightness, as lighting values in '06 are a decimal number between 0 and 1. This selector enforces a minimum value that the number must exceed before it can be selected for use.
+
 ### Randomise Light Direction
 
 Randomises the direction that lights are cast from, affecting how the scene is illuminated and how the shadows appear.
