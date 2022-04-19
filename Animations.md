@@ -29,3 +29,11 @@ Takes the character animation files used for lip-syncing and facial expressions 
 ### Shuffle Event Cameras
 
 Takes the camera animation files used in cutscenes and shuffles them, changing the angles and movements the camera makes in various scenes.
+
+### Randomise Animation Framerate
+
+Randomises how fast an animation will play, configurable in the Minimum and Maximum Numerical Selectors below.
+
+### Exclude Lights
+
+Prevents Dyanmic Lights (such as the Aquatic Base alarm) from being affected by the Randomise Animation Framerate option.

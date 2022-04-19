@@ -77,3 +77,15 @@ Changes elements of various details in stages that do not impact playability of 
 ### Randomise Particles
 
 Changes what particle systems are called for in stages, these are usually used for things such as flames, snow or other graphical effects. The valid particle banks to select particles from can be configured in the list on the eighth tab of the sub box to the right.
+
+### Use Unused Jump Boards
+
+**This option is not recommended to be enabled if the intent is to try and play through the whole game due to it breaking sequences**
+
+Changes Jump Panels into the unused Sonic Unleashed style Jump Boards, with a configurable chance set in the Numerical Selector below.
+
+### Shuffle Object Positions
+
+**This option is not recommended to be enabled due to it making stages very hard (if not impossible) to play**
+
+Takes every object (minus ones selected in the blacklist on the ninth tab of the sub box to the right) and shuffles their positions in the level around.

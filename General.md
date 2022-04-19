@@ -18,6 +18,14 @@ This is the Seed that the Randomiser functions will use to base their selections
 
 The Randomisation Seed is also used to identify the created mod file for the Mod Manager.
 
+### Patch Directory
+
+Where the Sonic '06 Mod Manager patches are located. This setting is currently worthless and is intended for future proofing.
+
+### Disable Easter Egg Seeds
+
+Prevents the Easter Eggs present in the Randomiser from activating.
+
 ***
 
 The following buttons are present no matter which tab is selected, but are documented here due to their more generic nature.
