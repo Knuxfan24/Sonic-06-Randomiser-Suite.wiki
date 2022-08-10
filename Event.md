@@ -51,3 +51,7 @@ Randomly selects a terrain map to place each in-engine cutscene into. The availa
 ### Shuffle Event Order
 
 Randomises which cutscenes play at what point, this affects both in-engine and prerendered cutscenes, and is the most amusing in a story mode playthrough.
+
+### Ignore Prerendered Scenes
+
+Leaves the prerendered full motion video scenes alone when shuffling the event order, useful for keeping down filesizes of the final randomisation.

@@ -33,3 +33,23 @@ Forces the generated mod to enable random [Mod Manager Patches](https://github.c
 ### Auto Unlock Episodes
 
 Modifies Sonic's first mission lua to set the global flags to unlock Shadow and Silver's episodes from the start of the game. Useful when playing through from a new file so you don't need to play Sonic's story over and over.
+
+### Randomise Prop PSI Behaviour
+
+Changes how props react when grabbed by Silver's physcokenesis. From not being grabbable at all, being picked up as normal or being semi-controllable like the Kingdom Valley pendulums.
+
+### Don't Disable Grabbing
+
+This option can only be selected when Randomise Prop PSI Behaviour is enabled and simply prevents it from making a normally grabbable prop not be affected by Silver's power.
+
+### Ignore Debris
+
+This option can only be selected when Randomise Prop PSI Behaviour is enabled and prevents it from applying PSI edits to props that are used as debris.
+
+### Randomise Prop Debris
+
+Randomises the debris that spawn from a prop when it breaks.
+
+### Generate Random Episode
+
+Generates a random 45 stage long marathon that plays the stages and bosses from each story in a random order. By default, this option can use the Normal Mode and Hard Mode object placements, but can be made to also include the Very Hard Mode DLC as an option if the archives containing their files are provided in the `Random Episode DLC` tab and the option to include them is enabled.

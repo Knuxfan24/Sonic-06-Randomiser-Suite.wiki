@@ -43,3 +43,7 @@ Randomises the scene's Environment Map (often referred to as a Cubemap), these a
 ### Randomise Skyboxes
 
 Randomises the sky that will be drawn in a stage. The available skyboxes can be configured in the list in the second tab of the sub box to the right.
+
+### Disable Bloom
+
+Sets all the scene lua bloom scales to 0, preventing the bloom value from massively washing scenes out and obscuring visuals.

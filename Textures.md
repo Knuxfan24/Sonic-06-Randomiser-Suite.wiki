@@ -27,9 +27,3 @@ Ignore all the base game textures when randomising and only select any custom on
 **This option is not recommended to be enabled due to it being potentially unstable and causing flashing**
 
 Deletes all the textures in the selected stage archives. When a texture is missing, the game will usually grab whatever texture data is currently in its memory to fill the gap, leading to textures from characters and objects often being pulled and changing on the fly.
-
-### Randomise Vertex Colours
-
-**This option is not recommended due to it making everything very weirdly rainbow coloured**
-
-Takes all the model files specified in the selected stage archives and changes the colour painted onto each vertex of it.
