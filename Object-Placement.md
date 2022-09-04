@@ -89,3 +89,9 @@ Changes Jump Panels into the unused Sonic Unleashed style Jump Boards, with a co
 **This option is not recommended to be enabled due to it making stages very hard (if not impossible) to play**
 
 Takes every object (minus ones selected in the blacklist on the ninth tab of the sub box to the right) and shuffles their positions in the level around.
+
+### Duplicate Enemies
+
+**This option is not recommended to be enabled due to it making stages a lot harder to play**
+
+Clones every enemy in a level and updates any group that calls for the enemy to also call for its clone. This also clones Bosses as well (minus the Egg Wyvern which completely fails to function when cloned for some reason).

@@ -28,7 +28,7 @@ This option can only be selected when Randomise Surface Types is enabled and cha
 
 **This option is not recommended due to potential for patches clashing and due to potentially bizarre gameplay changes**
 
-Forces the generated mod to enable random [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches), from the user's own list stored at the path specified in the `Patch Directory` option in the General tab. Patches can be excluded from the selection chance from the list in the sub box to the right and the liklihood of a patch being enabled can be controlled by the Weight value below the Checkbox.
+Forces the generated mod to enable random [Mod Manager Patches](https://github.com/Knuxfan24/Sonic-06-Mod-Manager-Patches), from the user's own list stored at the path specified in the `Patch Directory` option in the General tab. Patches can be excluded from the selection chance from the list in the sub box to the right and the liklihood of a patch being enabled can be controlled by the Weight value below the checkbox.
 
 ### Auto Unlock Episodes
 

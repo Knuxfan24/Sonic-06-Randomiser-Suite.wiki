@@ -14,6 +14,6 @@ Affects how likely the Wildcard is to enable an option.
 
 ***
 
-All the Checkboxes following the Weight corrospond to a Randomisation Tab. These simply control whether or not the Wildcard is able to enable elements from these tabs.
+All the checkboxes following the Weight corrospond to a Randomisation Tab. These simply control whether or not the Wildcard is able to enable elements from these tabs.
 
 The sub box to the right contains lists of the various options each Randomisation Tab, unchecking them here disables the Wildcard from even trying to enable them, by default, any options I mark as Not Recommended are disabled.

@@ -37,3 +37,7 @@ Randomises how fast an animation will play, configurable in the Minimum and Maxi
 ### Exclude Lights
 
 Prevents Dyanmic Lights (such as the Aquatic Base alarm) from being affected by the Randomise Animation Framerate option.
+
+### T-Pose Animations
+
+Causes all the rotation keyframes to be stripped from none root nodes, causing the model to T-Pose for the animation's duration. The chance for this option to effect each given animation file can be adjusted with Chance Numerical Selector below.
