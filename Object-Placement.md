@@ -24,6 +24,8 @@ This option can only be selected if the Randomise Enemy Behaviour checkbox is al
 
 ### Randomise Characters
 
+**This option is not recommended to be enabled due to it making a lot of stages unplayable**
+
 Randomises which characters the player will control during the stages, alongside any amigos that may be present. Some characters will render certain stages (such as Sonic's Wave Ocean) unbeatable due to a lack of specialised states.
 
 The available characters can be configured in the list on the second tab of the sub box to the right.
@@ -33,6 +35,8 @@ The available characters can be configured in the list on the second tab of the 
 Changes the contents of the various Item Capsules within the stages. The available items can be configured in the list on the third tab of the sub box to the right.
 
 ### Randomise Standard Props
+
+**This option is not recommended to be enabled due to it making a lot of stages unplayable**
 
 Changes what props spawn at points throughout the stages. Standard Props are objects that pull from the `Common.bin` file; these usually have collision and interact with the Havok physics engine. The valid props (using their internal names due to the staggeringly high amount) can be configured in the list on the fourth tab of the sub box to the right.
 

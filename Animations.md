@@ -40,4 +40,4 @@ Prevents Dyanmic Lights (such as the Aquatic Base alarm) from being affected by 
 
 ### T-Pose Animations
 
-Causes all the rotation keyframes to be stripped from none root nodes, causing the model to T-Pose for the animation's duration. The chance for this option to effect each given animation file can be adjusted with Chance Numerical Selector below.
+Causes all the rotation keyframes in player and cutscene animations to be stripped from none root nodes, causing the model to T-Pose for the animation's duration. The chance for this option to effect each given animation file can be adjusted with the `Chance` Numerical Selector below.

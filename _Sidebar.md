@@ -15,6 +15,8 @@
 		- [User Interface](UI)
 		- [Miscellaneous](Miscellaneous)
 	
+	- [Generated Episode](Generated-Episode)
+	
 	- [Custom](Custom)
 	
 	- [Wildcard](Wildcard)

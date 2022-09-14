@@ -16,6 +16,10 @@ Randomises how much health every enemy behaviour has, between the Minimum and Ma
 
 This option can only be selected when Randomise Enemy Health is enabled and adds bosses to the health randomisation as well.
 
+### Randomise Enemy Wait Times
+
+Randomly generates a value between the Minimum and Maximum values below for every Wait instance in the enemy lua scripts, affecting how long they wait between actions (such as the attack cycles for the Egg Genesis or the wait between firing missiles for Egg Busters).
+
 ### Randomise Surface Types
 
 Randomises the collision surface tags to change the footstep sounds used throughout stages and hub worlds.
@@ -49,7 +53,3 @@ This option can only be selected when Randomise Prop PSI Behaviour is enabled an
 ### Randomise Prop Debris
 
 Randomises the debris that spawn from a prop when it breaks.
-
-### Generate Random Episode
-
-Generates a random 45 stage long marathon that plays the stages and bosses from each story in a random order. By default, this option can use the Normal Mode and Hard Mode object placements, but can be made to also include the Very Hard Mode DLC as an option if the archives containing their files are provided in the `Random Episode DLC` tab and the option to include them is enabled.
