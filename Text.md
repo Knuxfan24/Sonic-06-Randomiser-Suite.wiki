@@ -16,6 +16,18 @@ Replaces every message with a completely random string of words, pulled from a l
 
 This option is only available if the Generate Random Text checkbox is also checked, and simply forces the generation system to select words that match the character count of the word being replaced. For some strings in some languages this will fail and be ignored, due to character counts exceeding the longest word in the list.
 
+### Include Vox Packs
+
+Also randomly generate text for any Voice Packs included in the Randomisation process.
+
+### Use Text to Speech
+
+Generate text to speech audio for the random text.
+
+### Include Vox Packs
+
+Also include the Voice Packs in the Text to Speech. This option needs the first Include Vox Packs option to also be enabled.
+
 ### Randomly Colour Text
 
 Rolls a chance each character to set a RGBA Colour tag, resulting in letters within messages having random colours. The colourisation can be made more or less likely by adjusting the Weight parameter below.

@@ -41,3 +41,11 @@ Prevents Dyanmic Lights (such as the Aquatic Base alarm) from being affected by 
 ### T-Pose Animations
 
 Causes all the rotation keyframes in player and cutscene animations to be stripped from none root nodes, causing the model to T-Pose for the animation's duration. The chance for this option to effect each given animation file can be adjusted with the `Chance` Numerical Selector below.
+
+### Retarget Event Animations
+
+Takes cutscene models and animations and shuffles them around, causing character models to appear as another character's in cutscenes, with often horrific results.
+
+### Force Different Model
+
+Forces that the model selected for the animation with the `Retarget Event Animations` option is a different model than the one the animation is intended for.
